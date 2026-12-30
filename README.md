@@ -12,13 +12,13 @@
 - 🖥️ Administer **`astral-node`**, a headless Ubuntu Server 24.04 LTS homelab running Docker, Tailscale, PM2, `code-server`, Upstash Redis, and local AI/media stacks.
 - 🤖 Prototype embedded hardware with **ESP32-S3 WROOM**, **Arduino Uno R4 Minima**, sensors, servos, and multi-agent LLM/vision pipelines (**Ollama, LangGraph, PyTorch, OpenCV, MediaPipe**).
 - 📐 Competitive math background (**AMC 10, MATHCOUNTS, UIL**) and **Taekwondo Brown Belt** at Vanguard Martial Arts.
-- 🤝 Co-founder and Student Central Technician Operator for **Water the Willow** ([waterthewillow.org](https://waterthewillow.org)), a youth-led 501(c)(3) chapter.
+- 🤝 Co-founder and Student Central Technician Operator for **Water the Willow** (early stages; domain not purchased yet), a youth-led 501(c)(3) chapter.
 
 ## 💼 Experience, Leadership & Honors
 
 ### 💻 Engineering & Leadership
-- **Co-Executive & Student Central Technician Operator** | *Water the Willow (CHS9 Chapter)* *(2026 - Present)*
-  - Co-founded and operate the youth-led 501(c)(3) chapter, building logistics and volunteer-tracking tooling for members.
+- **Co-Executive & Student Central Technician Operator** | *Water the Willow (CHS9 Chapter)* *(Starting / 2026 - Present)*
+  - Co-founding a youth-led 501(c)(3) chapter in its early setup stages (domain not purchased yet), planning logistics and volunteer-tracking tooling for members.
 - **Former Web Developer & Python Club Tutor** | *Coding Buds* *(Through September 2026)*
   - Delivered frontend redesigns, maintenance, and serverless email/routing workflows before stepping back to focus on robotics and lab systems.
 - **Digital Systems & Fundraising Lead (Volunteer)** | *America 4 Africa (A4A) Club* *(February 2026 - Present)*
