@@ -1,100 +1,61 @@
 # Hi, I'm Pavan! 🚀
 
-### 👨‍💻 Student Developer | Hardware-Software Integration | Systems Thinker
+### 👨‍💻 Full-Stack Developer | Robotics & Embedded Systems | Homelab Engineer
 
-📍 Coppell, Texas, United States
+📍 Coppell, Texas, United States • 🌐 [pavan-sankiliraj.cv](https://pavan-sankiliraj.cv)
 
 ---
 
 ## 🔥 About Me
-- 🎓 **Freshman at Coppell High School 9 focused on robotics, computer science, and engineering.**
-- 💻 Proficient in **Full Stack Web Development** and hardware-software integration.
-- 🔧 Passionate about building serverless architectures, automation engines, and database logic.
-- 📐 Backed by a strong foundation in **Competitive Mathematics** (MATHCOUNTS, AMC 10, UIL Mathematics).
-- 🥋 Disciplined **Taekwondo Brown Belt**, bringing focus and iteration to my engineering workflows.
-- 📖 Committed to open-source contributions, peer mentorship, and civic tech projects.
+- 🎓 **9th-grade student at Coppell High School Ninth Grade Campus (CHS9, Class of 2030)** focused on computer science, robotics, and engineering.
+- 💻 Building full-stack applications with **Next.js, React, TypeScript, Tailwind CSS, Python, FastAPI, Supabase, Vercel, Cloudflare, and Resend**.
+- 🖥️ Administer **`astral-node`**, a headless Ubuntu Server 24.04 LTS homelab running Docker, Tailscale, PM2, `code-server`, Upstash Redis, and local AI/media stacks.
+- 🤖 Prototype embedded hardware with **ESP32-S3 WROOM**, **Arduino Uno R4 Minima**, sensors, servos, and multi-agent LLM/vision pipelines (**Ollama, LangGraph, PyTorch, OpenCV, MediaPipe**).
+- 📐 Competitive math background (**AMC 10, MATHCOUNTS, UIL**) and **Taekwondo Brown Belt** at Vanguard Martial Arts.
+- 🤝 Co-founder and Student Central Technician Operator for **Water the Willow** ([waterthewillow.org](https://waterthewillow.org)), a youth-led 501(c)(3) chapter.
 
-## 💼 Extracurriculars, Volunteer Work & Personal Projects
+## 💼 Experience, Leadership & Honors
 
-### 💻 Technical Projects & Organization Roles
-* **Lead Volunteer Web Developer** | *Coding Buds (Student Org)* *(April 2026 - Present)*
-  * Architected and maintained core front-end layout features using modern HTML, CSS, and component logic.
-  * Optimized administrative workflows by implementing serverless email routing protocols (Cloudflare DNS management & EmailJS).
-  * Maintained high performance and cross-device stability for a peer-to-peer programming mentorship platform.
+### 💻 Engineering & Leadership
+- **Co-Executive & Student Central Technician Operator** | *Water the Willow (CHS9 Chapter)* *(2026 - Present)*
+  - Co-founded and operate the youth-led 501(c)(3) chapter, building logistics and volunteer-tracking tooling for members.
+- **Former Web Developer & Python Club Tutor** | *Coding Buds* *(Through September 2026)*
+  - Delivered frontend redesigns, maintenance, and serverless email/routing workflows before stepping back to focus on robotics and lab systems.
+- **Digital Systems & Fundraising Lead (Volunteer)** | *America 4 Africa (A4A) Club* *(February 2026 - Present)*
+  - Supported donor routing, campaign infrastructure, and promotional web components.
 
-* **Lead Developer (Personal Project)** | *Rune Health* *(December 2025 - Present)*
-  * Custom-designed an AI-powered personal lifestyle optimization web application engineered to deliver real-time caloric charting.
-  * Built relational database tables and serverless scripts to automate user state tracking, progress charting, and localized data mutations.
-  * Formulated physical engineering validation tests to safely connect complex API-driven model layers with stateful user interactions.
-
-### 🏆 Leadership & Community Engagement
-* **Digital Systems & Fundraising Lead (Volunteer)** | *America 4 Africa (A4A) Club* *(February 2026 - Present)*
-  * Coordinated digital campaign infrastructure to maximize community outreach and donor engagement for regional aid initiatives.
-  * Configured and monitored digital donation platforms to ensure seamless transaction routing, system transparency, and accurate donor tracking.
-  * Collaborated with club leadership to align promotional web components with institutional awareness goals.
-
-### 📜 Academic Honors & Distinctions
-* **3rd Place Winner (Junior Division: Physics & Astronomy)** | *Dallas Regional Science & Engineering Fair (DRSEF)* *(April 2026)*
-  * Awarded 3rd place regionally for experimental engineering design and technical system execution.
-  * Successfully presented complex system architectures and hardware efficiency data to a panel of expert industry judges.
-* **Competitive Mathematics Competitor** | *MATHCOUNTS, AMC 10, & UIL Academic Team* *(September 2025 - Present)*
-  * Consistently train in advanced algorithmic problem solving, number theory, and mathematical proofs to support school competitive divisions.
+### 🏆 Honors & Competitions
+- **3rd Place (Junior Division: Physics & Astronomy)** | *Dallas Regional Science & Engineering Fair (DRSEF)* *(April 2026)*
+  - Partnered on experimental engineering design and technical execution; continuing 2026–2027 ISEF-track robotics research as a partnered team.
+- **Coppell ISD Academic Achievement Recognition** | *3rd in District* *(May 2026)*
+- **Competitive Mathematics** | *AMC 10, MATHCOUNTS, & UIL*
 
 ---
 
 ## 🛠 Tech Stack
 
-### **Languages & Core Foundations**
-- **Python** (Automation Scripting, Backend Engines, Framework Development)
-- **JavaScript / TypeScript** (Asynchronous Client Logic, Serverless Functions)
-- **HTML5 & CSS3** (Responsive Framework Layouts, Custom Aesthetic Styling)
-- **SQL** (Relational Database Design, Complex Schema Construction)
-
-### **Systems Architecture & Backend Ops**
-- **Database & State Management:** Supabase (PostgreSQL), Secure Row-Level Security Policies
-- **Authentication:** Supabase Auth (Multi-factor workflows & secure user table integration)
-- **Email & Automation Protocols:** Resend API, EmailJS, Cloudflare SMTP routing, Google App Passwords
-
-### **Hosting & Cloud Infrastructure**
-- **Application Deployment:** Vercel (Next.js continuous delivery pipelines), Netlify
-- **DNS & Edge Network:** Cloudflare DNS management, Cloudflare Workers & Pages
-
-### **Hardware & IoT Engineering**
-- **Environments & Tools:** MicroPython, ESP32-S3 Microchip architectures, Thonny IDE, VS Code
-
-### **UI/UX & Asset Management**
-- **Design Frameworks:** Canva Pro asset production, vector layouts, dynamic interface cards
-
-### **DevOps & Collaborative Workflows**
-- **Version Control:** Git version branching, GitHub repository management ecosystem
+- **Languages & Core:** Python, TypeScript, JavaScript, C/C++, HTML5, CSS3, SQL
+- **Frontend & Web:** Next.js, React, Tailwind CSS, FastAPI
+- **Data, Auth & Infra:** Supabase (PostgreSQL, Auth, RLS), Upstash Redis, Vercel, Cloudflare (DNS, Workers, Pages), Resend
+- **AI & Agents:** Google Gemini, Ollama, LangGraph, PyTorch, OpenCV, MediaPipe
+- **Homelab & DevOps:** Ubuntu Server 24.04 LTS, Docker, Tailscale, PM2, `code-server`, Git / GitHub Actions
+- **Hardware & Embedded:** ESP32-S3 WROOM, Arduino Uno R4 Minima, MicroPython, I2C LCDs, servos, relays
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 [Rune Health](https://github.com/Astral-mk4u48/aurahealth)
-- **Overview:** An AI-powered personal health tracking and lifestyle optimization web application engineered to deliver real-time caloric charting, responsive physical tracking, and tailored nutritional mutations.
-- **Tech Stack:** Next.js (TypeScript), Tailwind CSS, Supabase (PostgreSQL), Supabase Auth & Google OAuth, Google Gemini 2.5 Flash API, Vercel.
-- **Key Features:**
-  - Integrated natural language AI food logging and real-time macromolecule data serialization.
-  - Interactive database containing 400+ exercises with intelligent form guides and 500+ customizable recipes with AI-powered ingredient-swapping modules.
-  - Secure state management architecture supporting user-authenticated progress tracking charts, collaborative social groups with live leaderboards, and an interactive AI health coach chat.
+### 🔹 [astral-node-telemetry](https://github.com/Astral-mk4u48/astral-node-telemetry)
+- Live telemetry dashboard ([astral-node-telemetry.vercel.app](https://astral-node-telemetry.vercel.app)) backed by Next.js and Upstash Redis to monitor homelab health and events.
 
-### 🔹 [Coding Buds Platform](https://github.com/Astral-mk4u48)
-- **Overview:** A comprehensive frontend redesign, optimization, and system maintenance initiative for a live peer-to-peer programming mentorship web application.
-- **Tech Stack:** JavaScript, Next.js, HTML5, Custom CSS Layouts, Cloudflare DNS, EmailJS / Resend API.
-- **Key Features:**
-  - Modernized the complete visual architecture and user experience layers, implementing a clean, responsive layout across all device viewports.
-  - Upgraded core operational routing by integrating secure serverless form-submission hooks and transactional email protocols.
-  - Refactored legacy structural components to optimize loading performance, ensure cross-device stability, and maintain production deployment states.
+### 🔹 [Rune Health](https://myrunehealth.vercel.app)
+- AI-assisted personal health and nutrition tracking web app built with Next.js, TypeScript, Tailwind CSS, and Supabase ([repo](https://github.com/Astral-mk4u48/aurahealth)).
 
-### 🔹 ESP32 Microcontroller Frameworks
-- **Overview:** Low-level environment scripts and automation routines engineered to interface directly with physical microcontroller hardware modules.
-- **Tech Stack:** MicroPython, Thonny IDE, VS Code, Hardware Peripheral Architecture.
-- **Key Features:**
-  - Programmed asynchronous hardware state management routines to handle responsive, real-time board logic.
-  - Engineered direct hardware-to-software sensor interfacing to capture, process, and route environmental variables.
-  - Configured efficient microcontroller scripts designed to execute low-latency loop cycles and optimize device power distribution.
+### 🔹 Astral Assistant & Astral Lock
+- Self-hosted voice assistant and FastAPI/DNS focus-lockout portal running on the `astral-node` homelab.
+
+### 🔹 Morphing Lattice Tumbleweed Rover & ESP32 Prototypes
+- ISEF-track robotics/aerospace research prototypes alongside ESP32-S3 audio, display, and sensor control modules.
 
 ---
 
@@ -102,12 +63,11 @@
 
 ![My Live Ecosystem Stats](github-metrics.svg)
 
-*Note: This infographic is dynamically compiled and auto-updated using an active GitHub Actions workflow runner.*
+*Auto-updated via GitHub Actions.*
 
 ---
 
 ## 📫 Connect with Me
-- 📧 [pavan.sankiliraj@gmail.com](mailto:pavan.sankiliraj@gmail.com)
-- 🖥️ GitHub: [Astral-mk4u48](https://github.com/Astral-mk4u48)
-
-⭐ **Always looking to collaborate on open-source projects, student hackathons, and civic tech!**
+- 🌐 Portfolio: [pavan-sankiliraj.cv](https://pavan-sankiliraj.cv)
+- 📧 [me@pavan-sankiliraj.cv](mailto:me@pavan-sankiliraj.cv)
+- 💬 Discord: `m4ku48`
